@@ -1,0 +1,47 @@
+.container{
+    background-color: black;
+    height: 600px;
+    width: 1250px;
+     display: flex;
+     justify-content: end;
+     flex-direction: row;
+     display: flex;
+     display: inline;
+     
+     
+}
+.box{
+    background-color: red;
+    border: 3px solid rgb(32, 155, 27);
+    height: 175px;
+     width: 150px
+     
+     
+    
+}
+.y{
+    border: 10px solid rgb(12, 200, 252);
+    width: 1000px;
+    height: 1000px;
+    border-radius: 1000px;
+    background-color: rgb(7, 210, 210);
+    text-align: center;
+    text-transform:uppercase;
+    text-decoration-line:underline;text-shadow: 10px 10px   rgb(190, 21, 21);
+}
+*{
+    background-color: rgb(218, 61, 203);
+
+}
+div>p{
+    background-color: blue;
+    width: 60px;
+    height: 30px;
+    
+}
+div>span{
+    color: yellowgreen;
+    background-color: aqua;
+   
+}
+ 

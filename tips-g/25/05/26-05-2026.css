@@ -1,0 +1,39 @@
+span>a {
+    text-decoration: none;
+    color: white;
+padding: 10px;
+
+}
+
+a:hover {
+    outline: 1px solid white;
+    border-radius: 10px;
+}
+
+.fontawesome {
+    display: flex;
+    font-size: large;
+    background-color: rgb(54, 38, 103);
+    height: 50px;
+    padding: 10px;
+    color: rgb(243, 241, 241);
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.all{
+    display: flex;
+     align-items: center;
+     padding: 10px;
+}
+.all:hover{
+ outline: 1px solid white;
+    border-radius: 10px;
+   
+}

@@ -1,0 +1,33 @@
+section{
+    background-color: aqua;
+}
+section:hover{
+    background-color: rgb(234, 234, 211);
+}
+.jaadu{
+    background-color: powderblue;
+    color: brown;
+}
+.jaadu:hover{
+    background-color: pink;
+    color: black;
+}
+main>p{
+    color: yellowgreen;
+}
+.text{
+    color: rgb(8, 239, 239);
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1cap;
+    word-spacing: 1cap;
+    line-height: 5cap;
+    
+
+}
+.oo{
+    text-shadow: 15px 20px 10px red;
+    margin: 50px;
+
+    
+}

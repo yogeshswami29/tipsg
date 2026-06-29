@@ -1,0 +1,41 @@
+body{
+    width: 45%;
+    height: 20px;
+    background-image: url(https://assets.aboutamazon.com/29/94/a49b6a064bf19e75e8ee89e71b74/2025primeday-hero-2000x1125-10.jpg); width: auto;height: auto;
+     
+    align-items: first baseline;
+    justify-content: center;display: flex;
+    gap: 30px;
+    color:chartreuse;
+    /* margin-left: 200px; */
+    /* padding: 20px; */
+}
+div.i{
+    color: yellow;
+    align-items: start;
+    margin-right: 00px;
+    
+}
+.f{
+    margin-right: 00px;
+    
+}
+.r{
+    margin-right: 00px;
+}
+.y{
+    margin-right: 800px;
+}
+a{
+    align-items: center;
+    margin-right: 80px;
+}
+.yyyyyy{
+    margin-right: 50px;
+}
+.container{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: end;
+    font-size: x-large;
+
+}

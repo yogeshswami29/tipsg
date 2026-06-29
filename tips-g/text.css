@@ -1,0 +1,49 @@
+.yy{
+    text-align: end;
+    text-transform: capitalize;
+    text-decoration: line-through;
+    text-shadow: 15px 10px 5px yellowgreen;
+    line-height: 25px;
+    word-spacing: 10px;
+    letter-spacing: 20px;
+    color: rgb(122, 5, 232);
+}
+.yy:hover{
+    color: pink;
+}
+.pp{
+    font-size: x-large;
+    font-style: italic;
+    font-weight: bold;
+    color: yellowgreen;
+    text-shadow: 20px 10px 15px orange;
+} 
+.pp:hover{
+     color: yellow;
+    background-color: rgb(194, 7, 135);
+    height: 200px;
+}
+
+h4:hover{
+    color: chartreuse;
+   
+}
+
+.background{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3fGg33KuieCuoDec57yDDJCiFcNmSLMBSwg&s);
+    height: 1000px;
+    width: 100%;
+    background-repeat: no-repeat;
+background-size: cover;
+
+}
+.font{
+    font-family:Arial, Helvetica, sans-serif;
+    font-style: oblique;
+    border-style: groove;
+    border-color: aqua;
+    border-width: 15px;
+    font-size: 90px;
+    background-color:pink;
+}
+

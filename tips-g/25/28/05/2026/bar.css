@@ -1,0 +1,9 @@
+.bar{
+    background-color: rgb(72, 182, 246);
+    width:1250px;
+    height: 50px;
+    display: flex;
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+}
